@@ -1,0 +1,33 @@
+# OLA Ride Booking Analysis
+
+## Project Overview
+This project analyzes OLA ride booking data using MySQL.
+
+## Tools Used
+- MySQL
+- Excel
+
+## Dataset
+- OLA Ride Booking Dataset
+
+## SQL Concepts Used
+- SELECT
+- WHERE
+- GROUP BY
+- ORDER BY
+- Aggregate Functions
+- Views
+
+## Key Analysis
+- Successful Bookings
+- Cancelled Rides
+- Incomplete Rides
+- Ride Statistics
+
+## Project Files
+- OLA_Project.sql
+- ola_data.csv
+- Screenshots
+
+## Author
+Sachin Pachauri
